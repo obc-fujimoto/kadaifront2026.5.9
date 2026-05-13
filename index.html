@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>初級卒業課題</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header"> <!-- ヘッダーメニューの部分 -->
+    <nav class="nav">
+      <div class="nav-toggle" id="navToggle">☰</div> <!-- ボタン表示の部分 -->
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#hero">TOP</a></li>
+        <li><a href="#kodawari">こだわり</a></li>
+        <li><a href="#campaign">キャンペーン</a></li>
+        <li><a href="#contact">お問い合わせ</a></li>
+        <li><a href="#shop">店舗情報</a></li>
+      </ul>
+    </nav>
+  </header> <!-- ここまでヘッダーメニューの部分 -->
+
+    <a href="#hero" class="page-top">ページTOPへ</a>
+
+<section class="hero" id="hero"> <!-- 青空背景・紹介文・おにぎり3つの部分 -->
+  <div class="intro">
+    <p>遠い昔から親しまれ続ける<br>日本の伝統料理「おにぎり」<br>丹精込めて作りました。</p>
+  </div>
+
+      <div class="riceball-images">
+      <img src="./img/img_tenMusu.jpg">
+      <img src="./img/img_sisitoMIso.jpg">
+      <img src="./img/img_salt01.jpg">
+       </div>
+
+</section> <!-- ここまでヒーロー部分 -->
+
+
+  <section class="logo-section"><!-- のれん画像の部分 -->
+    <img src="./img/logo.png">
+  </section> <!-- ここまでのれん画像の部分 -->
+
+
+<section class="product"> <!-- 新発売！焼きおにぎりの部分 -->
+  <div class="new-product">
+    <img src="./img/img_asariYaki.png">
+  </div>
+
+  <!-- モバイルオーダー -->
+  <div class="mobile-order-card">
+
+    <div class="img-box">  <!-- ★これを追加 -->
+      <img src="./img/img_salt01.jpg">
+      <p class="mobile">並ばずに<br>受け取れます！</p>
+    </div>
+
+    <div class="mobile-frame">
+      <p>モバイルオーダー<br>はじめました</p>
+    </div>
+
+  </div>
+</section>
+
+
+<button class="order-btn" id="orderBtn">
+
+  <picture>
+    <!-- SP画像 -->
+    <source
+      srcset="./img/cta_btn_sp.png"
+      media="(max-width:768px)"
+    >
+
+    <!-- PC画像 -->
+    <img src="./img/cta_btn_pc.png" alt="今すぐ注文する">
+  </picture>
+
+</button>
+
+<!-- モーダル 注文フォーム -->
+<div class="modal" id="orderModal">
+
+  <div class="modal-content">
+        <span class="close">&times;</span>
+
+   <form class="order-form">
+
+  <!-- お客様情報 -->
+  <fieldset>
+    <legend>お客様情報</legend>
+
+    <div class="form-row">
+      <label>メールアドレス</label>
+      <input type="email">
+    </div>
+
+    <div class="form-row">
+      <label>お名前</label>
+      <input type="text">
+    </div>
+
+    <div class="form-row">
+      <label>電話番号</label>
+      <input type="tel">
+    </div>
+
+  </fieldset>
+
+  <!-- 住所 -->
+  <fieldset>
+    <legend>住所</legend>
+
+    <div class="form-row">
+      <label>郵便番号</label>
+      <input type="text">
+    </div>
+
+    <div class="form-row">
+      <label>都道府県</label>
+      <select>
+        <option>選択してください</option>
+         <option value="hokkaido">北海道</option>
+         <option value="aomori">青森</option>
+         <option value="iwate">岩手</option>
+      </select>
+    </div>
+
+    <div class="form-row">
+      <label>市区町村</label>
+      <input type="text">
+    </div>
+
+    <div class="form-row">
+      <label>番地</label>
+      <input type="text">
+    </div>
+
+    <div class="form-row">
+      <label>建物名・部屋番号</label>
+      <input type="text">
+    </div>
+
+  </fieldset>
+
+  <!-- 注文内容 -->
+  <fieldset>
+    <legend>注文内容</legend>
+
+<div class="order-grid">
+
+  <div class="item">
+    <span class="rice">塩むすび</span>
+    <input type="number" min="0">
+    <span>個</span>
+  </div>
+
+  <div class="item">
+    <span class="rice">焼きおにぎり（みそ）</span>
+    <input type="number" min="0">
+    <span>個</span>
+  </div>
+
+  <div class="item">
+    <span class="rice">焼きおにぎり（あさり）</span>
+    <input type="number" min="0">
+    <span>個</span>
+  </div>
+
+  <div class="item">
+    <span class="rice">焼きおにぎり（しょうゆ）</span>
+    <input type="number" min="0">
+    <span>個</span>
+  </div>
+
+</div>
+
+  </fieldset>
+
+  <button class="submit-btn">注文送信</button>
+
+</form>
+
+  </div>
+
+</div>
+
+  
+   <section class="kodawari" id="kodawari"> <!-- こだわりの部分 -->
+    <h2>こだわり</h2>
+    <p>お母さんやお父さんが握ってくれたおにぎり<br>
+        思い出してみると、何か特別なことをしているわけではないのに<br>
+        なぜだか美味しいと感じた思い出はありませんか？<br><br>
+        ひとにぎりでは、そんな大切な誰かが作ってくれたおにぎりを、<br>
+        再現できるようにこだわっています。
+    </p>
+          <div class="salt">
+        <img src="./img/img_salt02.jpg">
+    </div>
+  </section> <!-- ここまでこだわりの部分 -->
+  
+
+
+   <section class="campaign-container" id="campaign">
+    <div class="onigiri-image">
+      <img src="./img/img_takana.jpg">
+    </div>
+  
+    <section class="campaign">
+      <p>
+        ただいま公式Xにて<br>
+        <span class="highlight">該当ポストのリポスト＆フォローで</span><br>
+        <span class="coupon">100円割引クーポン</span>が当たる<br>
+        キャンペーン実施中！！
+      </p>
+    </section>
+  </section>
+
+  <div class="x-icon-link">
+    <a href="https://twitter.com/hitonigiri_onigiri" target="_blank" rel="noopener noreferrer">
+      <img src="./img/x_icon.png">
+    </a>
+  </div>
+  
+
+  <section class="contact" id="contact">
+    <h2>お問い合わせ</h2>
+    <form>
+      <label>お名前<span class="req">*</span></label><input type="text" required>
+      <label>メールアドレス<span class="req">*</span></label><input type="email" required>
+      <label>電話番号</label><input type="tel">
+      <label>お問い合わせ内容<span class="req">*</span></label><textarea required></textarea>
+    </form>
+
+<div class="shop" id="shop">
+
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d207741.6723911512!2d139.52572205476534!3d35.55460038850681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60185d73696b4951%3A0xe591f762c96271e5!2z44GT44Gg44KP44KK44GK44Gr44GO44KKIOOBsuOBqOOBq-OBjuOCiiDmqKrmtZzjg6_jg7zjg6vjg4njg53jg7zjgr_jg7zjgrrlupc!5e0!3m2!1sja!2sjp!4v1773467968973!5m2!1sja!2sjp" 
+    width="400"
+    height="300"
+    style="border:0;"
+    loading="lazy">
+  </iframe>
+
+  <address>
+    おにぎり屋 ひとにぎり<br>
+    〒０００ー００００<br>
+    東京都◯◯区◯◯１ー２ー３
+  </address>
+
+</div>
+  </section>
+
+<footer>
+
+  <div class="footer-menu">
+    <p>企業情報</p>
+    <p>採用情報</p>
+    <p>当店へのお問い合わせ</p>
+  </div>
+
+  <small>© Hitonigiri Co.Ltd.20XX</small>
+
+</footer>
+  
+  <script src="./js/script.js"></script>
+</body>
+</html>

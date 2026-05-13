@@ -1,0 +1,730 @@
+/*境目に下記を入れるとレスポンシブの検証がやりやすくなるよ
+* { border: 1px solid pink}*/
+
+body {
+  margin: 0;
+  font-family: 'Yu Gothic', sans-serif;
+  background-color: #fff;
+  color: #333;
+}
+
+/* ヘッダー */
+
+.header{
+  position:fixed;
+  top:0;
+  width:100%;
+  z-index:999;
+}
+
+/* ナビ */
+
+.nav{
+  position:relative;
+}
+
+/* ハンバーガー */
+
+.nav-toggle{
+  font-size:34px;
+  cursor:pointer;
+  padding:10px 20px;
+  background:#0b2c5c;
+  color:#fff;
+
+  position:absolute;
+  right:0;
+  top:0;
+  z-index:1000;
+}
+
+/* メニュー（最初は隠す） */
+
+.nav-menu{
+  display:none;
+  list-style:none;
+  margin:0;
+  padding:0;
+  background:#fff;
+}
+
+.nav-menu a{
+  display:block;
+
+  padding:20px 30px;
+
+  text-decoration:none;
+  font-size:20px;
+  font-weight:bold;
+
+  color:#000;
+  font-family: "Hiragino Mincho ProN", "游明朝", "Yu Mincho", "MS P明朝", serif;
+}
+
+/* JSで開いたとき */
+
+.nav-menu.active{
+  display:flex;
+}
+
+/* hover */
+
+.nav-menu a:hover{
+
+  background:#1B2E5E;
+  color:#fff;
+
+}
+
+/* PC表示 */
+
+@media screen and (min-width:769px){
+
+  .nav-menu.active{
+    flex-direction:row;
+    justify-content:center;
+    gap:40px;
+    padding:20px 0;
+  }
+
+}
+
+/* SP表示 */
+
+@media screen and (max-width:768px){
+
+  .nav-menu.active{
+
+    flex-direction:column;
+    text-align:center;
+
+    position:absolute;
+    width:100%;
+  }
+
+
+.nav-menu li{
+  border-right:1px solid #ccc;
+}
+  }
+
+
+/* ページTOPボタン */
+.page-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #003366;
+  color: #fff;
+  padding: 10px 14px;
+  font-size: 20px;
+  text-decoration: none;
+  z-index: 999;
+  font-family: "Hiragino Mincho ProN", "游明朝", "Yu Mincho", "MS P明朝", serif;
+}
+
+
+.hero { /* ヘッダー背景 (青空)*/
+
+  background: url(./img/bgimg_blueSky.jpg) no-repeat center center/cover;
+  text-align: center;
+  padding: 100px 20px 50px;
+  position:relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0 0 100px 100px;
+}
+
+.hero p { /* 紹介文の部分 */
+  font-family: "ヒラギノ明朝 ProN W6", "HiraMinProN-W6", "HG明朝E", "ＭＳ Ｐ明朝", "MS PMincho", "MS 明朝", serif;
+font-size: 32px;
+font-weight: bold;
+  margin-bottom: 10px;
+    color: #000;
+-webkit-text-stroke: 5px #fff;
+paint-order: stroke;
+
+  /* 縦書き */
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+}
+
+/* おにぎり3つの部分 */
+.riceball-images{
+  position:absolute;
+  bottom:-50px;   /* 下にはみ出す */
+  left:50%;
+  transform:translateX(-50%);
+  display:flex;
+  gap:40px;
+}
+
+.riceball-images img {
+  width:120px;
+  height:120px;
+  border-radius:50%;
+  object-fit:cover;
+}
+
+/* のれんの画像の部分 */
+.logo-section {
+  text-align: center;
+  background-color: #fff;
+  padding: 50px 0;
+
+}
+
+.logo-section img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* 焼きおにぎりと塩おにぎりの画像部分 */
+/* セクション */
+.product{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  padding:30px 20px;
+  background:#0b2c5c;
+}
+
+/* カード */
+.new-product,
+.mobile-order-card{
+  width:80%;
+}
+
+/* 画像 */
+.new-product img,
+.mobile-order-card img{
+  width:100%;
+  display:block;
+}
+
+/* 茶色カード */
+.mobile-order-card{
+  background:#9c7a44;
+  padding:10px;
+}
+
+/* 画像部分 */
+.img-box{
+  position:relative;
+}
+
+/* 画像の上の文字 */
+.mobile{
+  position:absolute;
+  width:90%;
+  top:30%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  text-align:left;
+  font-family: "ヒラギノ明朝 ProN W6", "HiraMinProN-W6", "HG明朝E", "ＭＳ Ｐ明朝", "MS PMincho", "MS 明朝", serif;
+  font-size:60px;
+  font-weight:bold;
+  -webkit-text-stroke: 1px #fff;
+}
+
+
+/* 下の文字 */
+.mobile-frame{
+  color:white;
+  font-size: 45px;
+  font-weight: bold;
+  font-family: "ヒラギノ明朝 ProN W6", "HiraMinProN-W6", "HG明朝E", "ＭＳ Ｐ明朝", "MS PMincho", "MS 明朝", serif;
+  padding:20px 10px;
+}
+
+.mobile-frame p{
+  margin:0;
+  line-height:1.8;
+
+}
+
+
+/* 注文 */
+
+/* CTAボタン */
+
+.order-btn{
+  display:block;
+  width:600px;
+  max-width:90%;
+
+  margin:70px auto; 
+
+  background:none;
+  border:none;
+  padding:0;
+
+  cursor:pointer;
+}
+
+/* 画像 */
+
+.order-btn img{
+  width:100%;
+  display:block;
+}
+
+/* ホバー */
+
+.order-btn:hover{
+  opacity:0.9;
+}
+
+
+
+/* モーダル */
+.modal{
+  display:none;
+  justify-content:center;
+  align-items:center;
+  position:fixed;
+  font-family: "ヒラギノ明朝 ProN W6", "HiraMinProN-W6", "HG明朝E", "ＭＳ Ｐ明朝", "MS PMincho", "MS 明朝", serif;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  z-index:10; 
+}
+
+.modal.active{
+  display:flex;
+}
+
+.modal-content{
+  background:#fff;
+  width:90%;
+  max-width:700px;
+  padding:20px;
+  border-radius:10px;
+  max-height:100vh;
+}
+
+.close{
+  position:absolute;
+  top:10px;
+  right:15px;
+  font-size:24px;
+  cursor:pointer;
+}
+
+.modal form{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.modal input{
+  padding:8px;
+}
+
+.modal button{
+  margin-top:20px;
+  padding:10px;
+  background:#0b2c5c;
+  color:#fff;
+  border:none;
+  font-family: "ヒラギノ明朝 ProN W6", "HiraMinProN-W6", "HG明朝E", "ＭＳ Ｐ明朝", "MS PMincho", "MS 明朝", serif;
+}
+
+/* 注文フォーム */
+
+.order-form{
+  display:flex;
+  flex-direction:column;
+}
+
+fieldset{
+  border:1px solid #ddd;
+  border-radius:10px;
+  padding:20px;
+}
+
+legend{
+  font-weight:bold;
+  padding:0 10px;
+}
+
+.form-row{
+  display:grid;
+  grid-template-columns: 150px 1fr;
+  align-items:center;
+  margin-bottom:5px;
+}
+
+input, select{
+  width:100%;
+  padding:5px;
+  border:1px solid #ccc;
+  border-radius:6px;
+}
+
+.order-grid{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:10px 30px;
+}
+
+.item{
+  display:flex;
+  align-items:center;
+}
+
+.rice{
+  margin-right:auto;
+}
+
+.item input{
+  width:50px;
+  margin-left:10px;
+}
+
+.submit-btn{
+  padding:15px;
+  background:#1e2f5c;
+  color:#fff;
+  border:none;
+  border-radius:8px;
+  font-size:18px;
+}
+
+/* ========= SP用（レスポンシブ） ========= */
+
+@media (max-width: 768px){
+
+  .order{
+    flex-direction: column;
+    width:90%;
+  }
+
+  .form-row{
+    grid-template-columns: 1fr;
+  }
+
+  .order-grid{
+    grid-template-columns: 1fr;
+  }
+
+  .modal-content{
+    width:90%;
+  }
+
+  /* メニュー */
+    .nav-menu li{
+    border-right:none;
+    border-bottom:1px solid #ccc;
+  }
+
+    /*  こだわり SP */
+
+  .kodawari{
+    padding:40px 20px 70px;
+    text-align:center;
+    background:#fff;
+  }
+
+  /* PC背景消す用 */
+  .kodawari::before{
+    display:none;
+  }
+
+  /* 見出し */
+
+.kodawari h2{
+
+  display:inline-block;
+  font-size:32px;
+  letter-spacing:0.2em;
+  padding:12px 60px;
+  margin-bottom:30px;
+  color:#1d2c5b;
+
+  /* 背景 */
+  background:
+    linear-gradient(
+      rgba(255,255,255,0.5),
+      rgba(255,255,255,0.5)
+    ),
+    url("../img/bgimg_ine.jpg");
+
+  background-position:center;
+  background-size:cover;
+  background-repeat:no-repeat;
+}
+
+  .kodawari p{
+    width:90%;
+    margin:0 auto;
+    text-align:left;
+    font-size:16px;
+    line-height:2;
+  }
+
+  .salt{
+    margin-top:35px;
+  }
+
+  .salt img{
+    position:static;
+    width:220px;
+    height:140px;
+    border-radius:50%;
+    object-fit:cover;
+  }
+
+}
+
+/* こだわり pc */
+.kodawari {
+  position: relative;
+  color: #333;
+  padding: 0 30px 50px 30px;
+  text-align: center;
+  z-index: 1;
+  font-family: "ヒラギノ明朝 ProN W6", "HiraMinProN-W6", "HG明朝E", "ＭＳ Ｐ明朝", "MS PMincho", "MS 明朝", serif;
+}
+
+.kodawari h2{
+  font-size: 54px;
+}
+
+.kodawari p {
+  font-size: 20px;
+}
+
+.kodawari::before {
+  content: '';
+  position: absolute;
+  left: 0;  bottom: 50px;
+  width: 100%; height: 100%;
+  background: url('../img/bgimg_ine.jpg') no-repeat center center/cover;
+  opacity: 0.3;
+}
+
+.salt img{
+  position:absolute;
+  right: 10px;
+bottom: -50px;
+  display:flex;
+  width:200px;
+  height:120px;
+  border-radius: 50%;
+  object-fit:cover;
+  z-index: 0;
+}
+
+
+/* キャンペーンセクション全体 */
+.campaign-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  width: 100vw;
+  padding: 60px 0;
+  background-color: #f9f9f9;
+  box-sizing: border-box;
+}
+
+/* おにぎり画像 */
+.onigiri-image img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ccc;
+}
+
+/* キャンペーンの枠 */
+.campaign {
+  border: 10px solid #003366;
+  padding: 10px;
+  background-color: #fff;
+  max-width: 600px;
+  text-align: center;
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.15);
+  font-size: 1.3em;
+}
+
+/* 割引クーポン */
+.campaign .coupon {
+  color: #B3000C;
+  font-size: 1.4em;
+  font-weight: bold;
+}
+
+/* マーカー風ハイライト */
+.campaign .highlight {
+  position: relative;
+  font-weight: bold;
+  font-size: 1.3em;
+  z-index: 1;
+}
+
+.campaign .highlight::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0.1em;
+  width: 100%;
+  height: 0.7em;
+  background-color: #FBFF0D;
+  z-index: -1;
+}
+
+.x-icon-link {
+  text-align: center;
+  padding: 15px;
+}
+
+.x-icon-link img {
+  max-width: 200px;
+}
+
+/* お問い合わせの部分 */
+.contact {
+  background-color: #9c774d;
+  color: #fff;
+  padding: 30px;
+  font-family: "ヒラギノ明朝 ProN W6", "HiraMinProN-W6", "HG明朝E", "ＭＳ Ｐ明朝", "MS PMincho", "MS 明朝", serif;
+  font-size: 24px;
+}
+
+.contact h2{
+  font-size: 40px;
+}
+
+.contact input, .contact textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+  border: none;
+}
+
+.req{
+   color: red;
+}
+
+/* 地図と住所の部分 */
+.iframe-wrp {
+  position: relative;
+}
+
+.shop{
+  display:flex;
+  gap:40px;
+  margin:80px auto;
+  width:80%;
+}
+
+.shop address{
+  font-family: "ヒラギノ明朝 ProN W6", "HiraMinProN-W6", "HG明朝E", "ＭＳ Ｐ明朝", "MS PMincho", "MS 明朝", serif;
+  line-height:1.8;
+  font-size: 24px;
+}
+
+footer {
+  text-align: center;
+  padding: 5px;
+  background-color: #9c774d;
+  color: #fff;
+  font-family: "ヒラギノ明朝 ProN W6", "HiraMinProN-W6", "HG明朝E", "ＭＳ Ｐ明朝", "MS PMincho", "MS 明朝", serif;
+}
+
+.footer-menu{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+}
+
+
+footer p{
+  font-size: 32px;
+}
+
+footer small{
+  font-size: 24px;
+}
+
+/* SP版 */
+
+@media screen and (max-width:768px){
+
+  /* お問い合わせ */
+
+  .contact {
+    padding:40px 20px;
+    text-align:center;
+  }
+
+  .contact h2{
+    font-size:40px;
+    margin-bottom:35px;
+  }
+
+  .contact form{
+    width:100%;
+  }
+
+  .contact label{
+    display:block;
+    text-align:left;
+    margin-top:20px;
+    margin-bottom:8px;
+    font-size:16px;
+  }
+
+  .contact input,
+  .contact textarea {
+
+    box-sizing:border-box;
+    padding:12px;
+  }
+
+  /* 地図と住所 */
+
+  .shop{
+    flex-direction:column;
+    align-items:center;
+    gap:25px;
+
+    margin:50px auto 0;
+    width:100%;
+  }
+
+  .shop address{
+    line-height:2;
+    text-align:center;
+  }
+
+  /* footer */
+
+  footer{
+    padding:25px;
+  }
+
+.footer-menu{
+  flex-direction:column;
+  align-items:center;
+  gap:10px;
+}
+
+.footer-menu p{
+  font-size:20px;
+}
+
+  footer small{
+
+    display:block;
+    margin-top:20px;
+
+    font-size:14px;
+  }
+
+}
